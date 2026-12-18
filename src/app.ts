@@ -2,7 +2,6 @@ import { Hono } from "hono"
 import * as v from "valibot"
 import { type Config, fileTtlMs, maxFileSizeBytes, maxTotalStorageBytes } from "./config.js"
 import {
-  importHmacKey,
   importRsaPublicKey,
   type ShortLivedTokenPayload,
   tokenIsModerator,
