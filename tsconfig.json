@@ -1,12 +1,12 @@
 {
   "compilerOptions": {
-    "target": "esnext",
+    "target": "es2026",
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "allowImportingTsExtensions": false,
     "resolveJsonModule": true,
     "noEmit": true,
-    "lib": ["esnext"],
+    "lib": ["es2026"],
     "types": ["bun"],
     "isolatedModules": true,
     "skipLibCheck": true,
