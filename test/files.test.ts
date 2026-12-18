@@ -59,11 +59,11 @@ describe("file upload / list / get / download / delete roundtrip", () => {
     const server = await makeTestServer()
     try {
       const fileId = "22222222-2222-4222-8222-222222222222"
-      await server.app.request(`/sessions/session-a/files`, {
+      await server.app.request("/sessions/session-a/files", {
         method: "POST",
         body: uploadForm("a.txt", "hello", "text/plain", fileId),
       })
-      const other = (await (await server.app.request(`/sessions/session-b/files`)).json()) as unknown[]
+      const other = (await (await server.app.request("/sessions/session-b/files")).json()) as unknown[]
       expect(other).toHaveLength(0)
       const missing = await server.app.request(`/sessions/session-b/files/${fileId}`)
       expect(missing.status).toBe(404)

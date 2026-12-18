@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test"
-import { s3PresignedGetUrl, type S3Config } from "../src/s3.js"
+import { type S3Config, s3PresignedGetUrl } from "../src/s3.js"
 
 const CONFIG: S3Config = {
   endpoint: "https://s3.example.test",

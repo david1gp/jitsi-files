@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test"
-import { createApp, type AppContext } from "../src/app.js"
+import { type AppContext, createApp } from "../src/app.js"
 import { loadConfig } from "../src/config.js"
 import { importHmacKey } from "../src/crypto.js"
 import { openFileIndex } from "../src/db.js"

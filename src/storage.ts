@@ -2,7 +2,7 @@ import { mkdir, rm } from "node:fs/promises"
 import { join } from "node:path"
 import type { Config } from "./config.js"
 import { importHmacKey, signDownloadToken } from "./crypto.js"
-import { s3DeleteObject, s3PresignedGetUrl, s3PutObject, type S3Config } from "./s3.js"
+import { type S3Config, s3DeleteObject, s3PresignedGetUrl, s3PutObject } from "./s3.js"
 
 export interface BlobStore {
   put(sessionId: string, fileId: string, fileName: string, bytes: Uint8Array, contentType: string): Promise<string>
