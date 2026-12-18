@@ -46,8 +46,8 @@
     "test:w": "bun test --watch",
     "typecheck": "tsc --noEmit -p ./tsconfig.json",
     "build": "rm -rf ./dist && bun build ./src/server.ts --outfile ./dist/server.js --target bun --format esm && chmod +x ./dist/server.js",
-    "format": "biome format --write src test package.json tsconfig.json biome.json README.md",
-    "format:check": "biome format src test package.json tsconfig.json biome.json README.md",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
     "smoke": "bash ./ops/smoke.sh"
   },
   "dependencies": {
@@ -55,7 +55,7 @@
     "valibot": "^1.5.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.2",
+    "@biomejs/biome": "^2.6.11",
     "@types/bun": "^1.4.4",
     "typescript": "^7.1.2"
   },
