@@ -37,7 +37,7 @@ bun run start    # run the built output
 bun test         # bun tests (auth, roundtrip, purge, TTL, persistence, S3)
 bun run typecheck
 bun run build    # emit dist/server.js
-bun run format   # biome
+bun run format   # bun fmt
 bun run smoke    # live curl smoke test against a local server (dev mode)
 ```
 
