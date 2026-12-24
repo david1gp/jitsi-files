@@ -44,7 +44,7 @@
     "start": "bun run dist/server.js",
     "test": "bun test",
     "test:w": "bun test --watch",
-    "typecheck": "tsc --noEmit -p ./tsconfig.json",
+    "typecheck": "bun check --no-script -p ./tsconfig.json",
     "build": "rm -rf ./dist && bun build ./src/server.ts --outfile ./dist/server.js --target bun --format esm && chmod +x ./dist/server.js",
     "format": "bun fmt --no-script",
     "format:check": "bun fmt --no-script --check",
